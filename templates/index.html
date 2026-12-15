@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Binary to Decimal Converter</title>
+</head>
+<body>
+    <h1>Binary to Decimal Converter</h1>
+
+    {% if error %}
+        <div style="color: red;">{{ error }}</div>
+    {% endif %}
+
+    <form method="post">
+        <label for="binary">Enter binary number:</label><br>
+        <input type="text" id="binary" name="binary" required><br><br>
+        <input type="submit" value="Convert">
+    </form>
+
+    {% if result %}
+        <h2>{{ result }}</h2>
+    {% endif %}
+</body>
+</html>
